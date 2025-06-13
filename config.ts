@@ -1,6 +1,6 @@
 import { ChainId } from "./types";
 
-export const testVersion = false;
+export const testVersion = true;
 
 //Random time interval of buy and sell
 export const maxInterval = 30000 //millisecond
@@ -17,4 +17,4 @@ export const fee = 0.001; //Must be greater than 0.001
 export const subWalletNum = 2;
 
 //ChainId : Sepolia, BSC, Ethereum
-export const CHAINID:ChainId = ChainId.BSC;
+export const CHAINID:ChainId = ChainId.Sepolia;

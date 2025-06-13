@@ -1,0 +1,16 @@
+[
+  {
+    "address": "0x3B1EdEa57b605522B372ad08837aB196E1E6500a",
+    "privateKey": "0x0bb2cb28d0c7f4d3880f2e86720f4a6a769662dca68fa78fc3538df8e235b8da",
+    "mnemonic": "before envelope hip arrow volcano chuckle patrol engage door join multiply october",
+    "amount": "0.001234",
+    "funded": "0.002234"
+  },
+  {
+    "address": "0x2c701Ff71cCdDCcD93Bd261379Fac61Aad91Dc25",
+    "privateKey": "0xc9e87aeb932ef0e92ff1f561ffe07aad3f19a9e337094aba00a8a632d69e4027",
+    "mnemonic": "pizza notable recall remove bubble song midnight gospel seat small seed suffer",
+    "amount": "0.001089",
+    "funded": "0.002089"
+  }
+]
