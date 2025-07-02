@@ -28,3 +28,10 @@ This project implements a custom EVM transaction bundler that leverages the Flas
 - **dotenv** for environment management
 
 ---
+
+
+# 👤 Author
+
+### Twitter: [@KEI_NOVAK](https://x.com/kei_4650)   
+
+### Telegram: [@KEI_NOVAK](https://t.me/Kei4650) 
