@@ -35,35 +35,6 @@ Built for builders, traders, and automation frameworks, it provides an SDK-like 
 
 ---
 
-## 🏗️ Architecture
-
-┌────────────────────────────┐
-│     User / Bot Strategy    │
-└─────────────┬──────────────┘
-              │
-              ▼
-┌────────────────────────────┐
-│  Four.Meme Bundler Engine  │
-│  • Bundle Builder           │
-│  • Simulation Layer         │
-│  • Signing & Nonce Manager  │
-│  • Trigger Handlers         │
-└─────────────┬──────────────┘
-              │
-              ▼
-┌────────────────────────────┐
-│  Four.Meme Relay Network   │
-│  (Private Validator Access)│
-└─────────────┬──────────────┘
-              │
-              ▼
-┌────────────────────────────┐
-│       BNB Smart Chain      │
-│   (Private Block Inclusion)│
-└────────────────────────────┘
-
-
----
 
 ## 🧩 Integration Ideas
 
@@ -88,5 +59,6 @@ Automated arbitrage bundles across private relay networks.
 ---
 
 ## 🛡️ License
+
 
 MIT License © 2025 KEI NOVAK
